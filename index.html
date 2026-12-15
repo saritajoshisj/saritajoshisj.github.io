@@ -159,6 +159,12 @@
   .links a{font-size:14px;font-weight:600;color:var(--mint-dark);border:1.5px solid #BFE3D7;padding:8px 14px;border-radius:9px}
   .links a:hover{background:#E3F3EE}
 
+  .re-card{grid-column:1/-1;display:grid;grid-template-columns:.72fr 1.28fr;gap:36px;align-items:center}
+  .re-card .vid{background:var(--navy);border-color:var(--line)}
+  .re-card .vid .th{aspect-ratio:759/530}
+  .re-card .play i{width:42px;height:42px}
+  .re-card .vid .play{opacity:1;background:none;align-items:end;padding-bottom:8%}
+
   /* why */
   .why-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
   .bg-card{background:var(--navy);color:var(--paper);border-radius:22px;padding:34px}
@@ -189,6 +195,7 @@
 
   @media (max-width:940px){
     .hero-grid,.project,.light-proj,.why-grid{grid-template-columns:1fr}
+    .re-card{grid-template-columns:1fr;gap:24px}
     .hero .profile{max-width:400px;width:100%;margin-inline:auto}
     .grid-3{grid-template-columns:repeat(2,1fr)}
     .strip .wrap{grid-template-columns:repeat(2,1fr)}
@@ -276,7 +283,7 @@
         <div class="s-card">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
           <div class="k">03 / SHORT-FORM</div><h3>Reels &amp; Shorts</h3>
-          <p>Vertical cuts with a strong hook, captions and on-screen text.</p>
+          <p>Vertical cuts with a strong hook, captions and on-screen text, for health creators and real estate brands.</p>
         </div>
         <div class="s-card">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
@@ -367,9 +374,9 @@
             <li>Video editing, uploads, titles and descriptions</li>
           </ul>
           <div class="mini-vids">
-            <a href="https://youtu.be/rcrFytEwbw8" target="_blank" rel="noopener" title="Cancer Fear-Mongering Exposed | Reelbaazi"><img src="https://i.ytimg.com/vi/rcrFytEwbw8/hqdefault.jpg" alt="Cancer Fear-Mongering Exposed" loading="lazy"><span>16K views</span></a>
+            <a href="https://youtu.be/rcrFytEwbw8" target="_blank" rel="noopener" title="Cancer Fear-Mongering Exposed | Reelbaazi"><img src="https://i.ytimg.com/vi/rcrFytEwbw8/hqdefault.jpg" alt="Cancer Fear-Mongering Exposed" loading="lazy"><span>17K views</span></a>
             <a href="https://youtu.be/SAkS_S4aSAs" target="_blank" rel="noopener" title="Ghee with Milk Lubricates Your Stomach?"><img src="https://i.ytimg.com/vi/SAkS_S4aSAs/hqdefault.jpg" alt="Ghee with Milk Lubricates Your Stomach?" loading="lazy"><span>15K views</span></a>
-            <a href="https://youtu.be/0GpTTgrNgeI" target="_blank" rel="noopener" title="White Sugar mein Bone Char? Fact Check"><img src="https://i.ytimg.com/vi/0GpTTgrNgeI/hqdefault.jpg" alt="White Sugar mein Bone Char?" loading="lazy"><span>14K views</span></a>
+            <a href="https://youtu.be/0GpTTgrNgeI" target="_blank" rel="noopener" title="White Sugar mein Bone Char? Fact Check"><img src="https://i.ytimg.com/vi/0GpTTgrNgeI/hqdefault.jpg" alt="White Sugar mein Bone Char?" loading="lazy"><span>15K views</span></a>
           </div>
           <div class="links">
             <a href="https://www.youtube.com/@vitamincouple_vc" target="_blank" rel="noopener">YouTube ↗</a>
@@ -392,6 +399,29 @@
             <li>Set up and managed BioShala's LinkedIn, X and Snapchat profiles</li>
           </ul>
         </div>
+
+        <div class="p-card re-card">
+          <div>
+            <span class="eyebrow">Real estate · Video editor</span>
+            <h3>A Square Realty</h3>
+            <p class="sub">Short property reels for a real estate brand's Instagram page.</p>
+            <ul class="ticks">
+              <li>Strong opening line to stop the scroll</li>
+              <li>Clean on-screen text that matches the brand's look</li>
+              <li>Cuts, transitions, colour correction and background music</li>
+            </ul>
+          </div>
+          <div class="vids">
+            <a class="vid" href="https://www.instagram.com/a_squarerealty/reel/DfTmNe_u_FD/" target="_blank" rel="noopener">
+              <div class="th"><img src="images/a-square-realty-reel.jpg" alt="Frame from the reel: What is real luxury?" loading="lazy"><span class="play"><i></i></span></div>
+              <div class="info"><div class="t">What if it's closer than you think?</div><div class="v">Watch on Instagram ↗</div></div>
+            </a>
+            <a class="vid" href="https://www.instagram.com/a_squarerealty/reel/DfoR2LkuVdA/" target="_blank" rel="noopener">
+              <div class="th"><img src="images/a-square-realty-diwali.jpg" alt="Frame from the Diwali offer reel" loading="lazy"><span class="play"><i></i></span></div>
+              <div class="info"><div class="t">Diwali special offer</div><div class="v">Watch on Instagram ↗</div></div>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -408,8 +438,8 @@
           <span class="eyebrow">Background</span>
           <h3>Pharmacist turned video editor</h3>
           <div class="bg-row"><b>87%</b><span>M.Pharm, Pharmaceutics · B.Pharm · D.Pharm</span></div>
-          <div class="bg-row"><b>~4 yrs</b><span>in pharmaceutical Quality Assurance</span></div>
-          <div class="bg-row"><b>3.5 yrs</b><span>as a pharmacy lecturer</span></div>
+          <div class="bg-row"><b>3.5 yrs</b><span>in pharmaceutical Quality Assurance</span></div>
+          <div class="bg-row"><b>2.5 yrs</b><span>as a pharmacy lecturer</span></div>
         </div>
         <div class="reasons">
           <div class="reason"><div class="n">1</div><div><h3>Pharmacy background</h3><p>I understand medical terms and drug names, and I avoid misleading claims.</p></div></div>
